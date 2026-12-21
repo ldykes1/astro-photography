@@ -88,7 +88,7 @@ const photos: Photo[] = [
 	{ file: "IMG_5660.JPG", focalLength: "25mm", aperture: "f/9", shutter: "1/20s", date: "Nov '26" },
 	{ file: "IMG_5755.JPG", focalLength: "35mm", aperture: "f/5.6", shutter: "1/500s", date: "Nov '26" },
 	{ file: "IMG_5757.JPG", focalLength: "28mm", aperture: "f/5.6", shutter: "1/320s", date: "Nov '26" },
-];
+].reverse();
 
 const getPhotoTitle = (filename: string) => filename.replace(".JPG", "").replace("_", " ");
 const isInitiallyVisible = (index: number) => index === 0 || index === 1 || index === photos.length - 1;
